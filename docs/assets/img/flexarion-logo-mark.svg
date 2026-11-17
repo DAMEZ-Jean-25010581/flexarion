@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Flexarion">
+<title>Flexarion</title>
+<defs>
+  <radialGradient id="mk-star" cx="50%" cy="50%" r="50%">
+    <stop offset="0" stop-color="#fff4d6"/>
+    <stop offset=".45" stop-color="#ffab4a"/>
+    <stop offset="1" stop-color="#e2461f"/>
+  </radialGradient>
+</defs>
+<g transform="rotate(-24 32 32)">
+  <path d="M6 32a26 9 0 0 1 52 0" fill="none" stroke="#5fe1ff" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+</g>
+<circle cx="32" cy="32" r="13" fill="url(#mk-star)"/>
+<g transform="rotate(-24 32 32)">
+  <path d="M58 32a26 9 0 0 1-52 0" fill="none" stroke="#5fe1ff" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="52" cy="38.6" r="3.4" fill="#e9fbff"/>
+</g>
+</svg>

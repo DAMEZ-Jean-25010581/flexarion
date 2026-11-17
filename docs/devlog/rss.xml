@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Devlog Flexarion</title>
+  <link>https://damez-jean-25010581.github.io/flexarion/devlog/</link>
+  <description>Journal de développement de Flexarion, studio de jeux vidéo de science-fiction à Aix-en-Provence.</description>
+  <language>fr-FR</language>
+  <item>
+    <title>Devlog #2 — Simuler la gravité tournante de la Couronne dans Godot 4</title>
+    <link>https://damez-jean-25010581.github.io/flexarion/devlog/gravite-tournante-godot/</link>
+    <guid>https://damez-jean-25010581.github.io/flexarion/devlog/gravite-tournante-godot/</guid>
+    <pubDate>Mon, 16 Nov 2026 09:00:00 +0000</pubDate>
+    <description>Marcher au plafond d&#x27;un anneau de 2 km de diamètre, sans donner le mal de mer au joueur : nos trois prototypes, les calculs et le code.</description>
+  </item>
+  <item>
+    <title>Devlog #1 — Pourquoi Flexarion fait un jeu sur une étoile qui meurt</title>
+    <link>https://damez-jean-25010581.github.io/flexarion/devlog/pourquoi-une-etoile-mourante/</link>
+    <guid>https://damez-jean-25010581.github.io/flexarion/devlog/pourquoi-une-etoile-mourante/</guid>
+    <pubDate>Mon, 16 Nov 2026 09:00:00 +0000</pubDate>
+    <description>Un coucher de soleil sur la Sainte-Victoire, une question qui ne nous a plus quittés, et notre choix de faire un jeu de science-fiction sans arme.</description>
+  </item>
+</channel>
+</rss>
