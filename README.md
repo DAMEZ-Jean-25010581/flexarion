@@ -1,3 +1,5 @@
+> **Ancienne version.** Le site officiel de Flexarion, studio de jeux vidéo indépendant à Aix-en-Provence, est désormais sur **[studio-flexarion.github.io](https://studio-flexarion.github.io/)** (jeu : *Ronin of the Black Sun*).
+
 # Flexarion — site du concours SEO
 
 Site du studio **Flexarion** (studio de jeux vidéo SF indépendant, Aix-en-Provence) et de son jeu phare **Les Veilleurs d'Asterion**.
